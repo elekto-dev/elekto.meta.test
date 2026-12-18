@@ -1,0 +1,18 @@
+# Rows are checked by test/login_rules.py in elekto-dev/elekto. Do not add quotes: several
+# logins are here because YAML reads them as numbers, booleans or null.
+eligible_voters:
+  - serenity611
+  - jeffwan
+  - TommyStarK
+  - AnupamGhosh
+  - some-dashed-Login
+  - 12345
+  - 0123
+  - 0x1f
+  - no
+  - on
+  - null
+  - jose
+  - Straße
+  - élodie
+  - Serenity611  # same voter twice
