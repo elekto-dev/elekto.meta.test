@@ -1,0 +1,15 @@
+name: Login Edge Cases
+organization: Elekto
+start_datetime: 2024-01-01 00:00:01
+end_datetime: 2024-01-31 23:59:59
+no_winners: 1
+allow_no_opinion: True
+delete_after: True
+show_candidate_fields:
+  - employer
+election_officers:
+  - JBerkus
+  - 0451
+eligibility: Hand-written test data, see test/login_rules.py in elekto-dev/elekto.
+exception_description: Hand-written test data.
+exception_due: 2024-01-20 23:59:59
